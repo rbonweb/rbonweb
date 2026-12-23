@@ -30,6 +30,7 @@ You don't need to know the technical details before we talk. I'll explain your o
 | [DraftRank](https://draftrank.app/) | AI-assisted content planning, writing and publishing. |
 | [Skopiq](https://skopiq.ai/) | AI-assisted creation of Shopify stores. |
 | [Xtasveer](https://www.xtasveer.com/) | AI-powered event photo delivery and studio management. |
+| [GEC Modasa](https://gecmodasa.ac.in/) | My first web project, co-developed during college. [Official development team credit](https://gecmodasa.ac.in/team.php). |
 
 I also write at [Debugly](https://debugly.dev/) about why software breaks, how to find the problem, and how to fix it.
 
