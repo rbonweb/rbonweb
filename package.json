@@ -1,0 +1,11 @@
+{
+  "name": "rbonweb-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:motion": "esbuild src/motion.js --bundle --minify --format=iife --target=es2020 --outfile=dist/motion.js --legal-comments=linked",
+    "build": "npm run build:motion"
+  },
+  "dependencies": {"motion": "15.0.3"},
+  "devDependencies": {"esbuild": "0.28.2"}
+}

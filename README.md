@@ -1,88 +1,54 @@
-# Hey there! I'm [Rohit Bhadani](https://github.com/rbonweb) 👋
+# Hey, I'm Rohit Bhadani 👋
 
-**Full Stack Developer · Founder at Krova Cloud · Author at Debugly**
+<img src="dist/images/rohit-bhadani.jpg" align="right" width="140" alt="Rohit Bhadani" />
 
-I build things I wish existed: cloud infrastructure with real isolation, web products that hold up in production, and technical writing that explains why software breaks.
+**Web App Developer & Technical Consultant**
 
-[🌐 Krova Cloud](https://krova.cloud/) · [✍️ Debugly](https://debugly.dev/) · [💼 LinkedIn](https://www.linkedin.com/in/rbonweb/) · [📫 Email](mailto:bhadanirohit1@gmail.com)
+Have an idea? Let's build it.
 
----
+I’m a self-taught developer with 7+ years of hands-on experience. I help businesses turn ideas into web apps that actually work, from planning and development to launch and beyond.
 
-<img align="right" src="https://avatars.githubusercontent.com/u/46120860?v=4" width="160" alt="Rohit Bhadani's GitHub avatar" />
+You don't need to know the technical details before we talk. I'll explain your options in plain English.
 
-### 🚀 About Me
-
-- 🔭 Building **[Krova Cloud](https://krova.cloud/)**, a platform for provisioning isolated Linux servers powered by Firecracker microVMs.
-- 💻 **7+ years of full-stack development** across SaaS, marketplaces, real estate, and e-commerce.
-- 🔐 Working on authentication product frontends at **[Secfense](https://secfense.com/)** using React, TypeScript, and Redux.
-- 🛍️ Previously led frontend architecture and engineering at **[Debutify](https://debutify.com/)**, progressing from developer to Chief Development Officer.
-- ✍️ Writing at **[Debugly](https://debugly.dev/)** about reproducible failures, root causes, and tested fixes.
-- 🤖 Using **Claude Code** for AI-assisted development, with engineering judgment and review at the centre of the workflow.
-- 📍 Based in **Surat, Gujarat, India**.
+[**Explore my portfolio**](https://rbonweb.in/) · [**Email me**](mailto:bhadanirohit1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rbonweb/) · [X](https://x.com/rbonweb) · [Instagram](https://www.instagram.com/rbonweb/)
 
 <br clear="right" />
 
----
+## How I can help
 
-### 🛠️ Tech Stack & Tools
+- **Plan your app.** Work out what to build first, choose the right technology, and avoid unnecessary costs.
+- **Build your idea.** Develop your web app, connect the systems it needs, test it and get it live.
+- **Put AI to work.** Add useful AI features and automations that make sense for your business.
+- **Improve your existing app.** Fix bugs, improve reliability and performance, and build new features.
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | JavaScript, TypeScript, React, Redux |
-| Backend | Node.js, Express, Laravel |
-| Databases | PostgreSQL, MySQL |
-| Cloud & Infrastructure | AWS, Linux, Firecracker microVMs |
-| E-commerce | Shopify, Liquid |
-| Development Tools | Git, GitHub, Claude Code |
+## A few projects I've worked on
 
-My work spans frontend architecture, authentication, production debugging, performance, and workload isolation.
+| Project | What it's about |
+|---|---|
+| [Krova Cloud](https://krova.cloud/) | Cloud infrastructure and isolated computing environments for AI agents and developers. |
+| [Debutify](https://debutify.com/) | Shopify themes and ecommerce tools. My experience includes theme development, performance and engineering leadership. |
+| [DraftRank](https://draftrank.app/) | AI-assisted content planning, writing and publishing. |
+| [Skopiq](https://skopiq.ai/) | AI-assisted creation of Shopify stores. |
+| [Xtasveer](https://www.xtasveer.com/) | AI-powered event photo delivery and studio management. |
 
----
+I also write at [Debugly](https://debugly.dev/) about why software breaks, how to find the problem, and how to fix it.
 
-### 🧩 What I'm Building
+## Tools I work with
 
-#### ☁️ [Krova Cloud](https://krova.cloud/)
+JavaScript, TypeScript, React, Next.js, Node.js, Python, PHP/Laravel, Rust, Go, Shopify, databases, APIs and cloud infrastructure. I’m always open to exploring the right technology for a project.
 
-Cloud infrastructure that gives each workload its own isolated environment. A **Cube** is a Firecracker-powered Linux microVM with its own kernel, reserved RAM and disk, and private-by-default networking. Krova provides provisioning, automatic HTTPS, snapshots, team access, and per-minute billing around those servers.
+## Let's talk
 
-[Explore Krova Cloud →](https://krova.cloud/) · [Explore Cubes →](https://krova.cloud/cube) · [GitHub organisation →](https://github.com/krovacloud)
+Whether you want a technical consultation or someone to build your application, I'd love to hear what you're working on.
 
-#### 🔎 [Debugly](https://debugly.dev/)
-
-A technical blog about **why software breaks and how to find out**. I trace failures from symptoms to root cause, keeping the reproduction steps, false leads, and fixes in the story so other developers can diagnose similar problems.
-
-Topics include application performance, PostgreSQL, authentication, networking, Shopify, and failures in AI-generated code.
-
-[Read the blog →](https://debugly.dev/) · [About Debugly →](https://debugly.dev/about/)
+**Email:** [bhadanirohit1@gmail.com](mailto:bhadanirohit1@gmail.com)  
+**Website:** [rbonweb.in](https://rbonweb.in/)  
+**Socials:** [LinkedIn](https://www.linkedin.com/in/rbonweb/) · [X](https://x.com/rbonweb) · [Instagram](https://www.instagram.com/rbonweb/)
 
 ---
 
-### 💼 Experience
+### About this repository
 
-- **[Krova Cloud](https://krova.cloud/)** — Founder; building cloud infrastructure with Firecracker microVMs.
-- **[Secfense](https://secfense.com/)** — Frontend Developer, part-time; React and TypeScript for an authentication security product.
-- **[Syngulr.ai](https://syngulr.ai/)** — Former Chief Development Officer; technical strategy, architecture, and engineering delivery.
-- **[Debutify](https://debutify.com/)** — Former Chief Development Officer; Shopify theme development and frontend engineering across a global remote team.
-- **[Hosting Gujju](https://hostinggujju.com/)** — Former Full Stack Developer; web development and production hosting support.
+This repository includes the source, assets and SEO files for my personal portfolio, hosted on Cloudflare Pages. The static site lives in `dist/`. For local development, run `python3 -m http.server 8080 --directory dist` and open [http://localhost:8080](http://localhost:8080).
 
----
-
-### 📂 On GitHub
-
-- [**React / Redux / Material UI boilerplate**](https://github.com/rbonweb/react-redux-materialui-boilerplate) — a public repository for exploring this frontend stack.
-- [**Krova Cloud repositories**](https://github.com/krovacloud) — explore the organisation behind Krova.
-- [**All my repositories**](https://github.com/rbonweb?tab=repositories) — projects, experiments, and forks.
-- [**Contribution activity**](https://github.com/rbonweb#overview) — see what I've been working on.
-
----
-
-### 🤝 Let's Connect
-
-Interested in cloud infrastructure, developer tooling, authentication, or a good debugging story? I'd like to hear from you.
-
-- **Email:** [bhadanirohit1@gmail.com](mailto:bhadanirohit1@gmail.com)
-- **LinkedIn:** [Rohit Bhadani](https://www.linkedin.com/in/rbonweb/)
-- **Website:** [rbonweb.in](https://rbonweb.in/)
-- **X:** [@rbonweb](https://x.com/rbonweb)
-
-> Build it. Understand how it fails. Make it better.
+The portfolio uses plain HTML and CSS with the Motion animation library. To rebuild the JavaScript bundle, run `npm install` and `npm run build`. Deploy the `dist/` folder to the Cloudflare Pages project named `rbonweb`.
